@@ -1,1 +1,4 @@
-Welcome to the Berkoy-ENT3320-Spring2021 wiki!
+## Welcome to our Wiki for ENT3320: YOU ARE PREPARED (V.2)!  
+  
+Here is our [syllabus.](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Spring2021/wiki/Syllabus)      
+Here you can find [team roles.](https://github.com/entertainmenttechnology/Berkoy-ENT3320-Spring2021/wiki/Team-Roles)
