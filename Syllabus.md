@@ -135,7 +135,7 @@ _Unless otherwise announced, our typical day will go like this:_
 _The schedule is subject to change as needed._      
 
 **Session 1, 2/2:** BHN by Allison, Introductions, Project Overview, Set Up    
-**Session 2, 2/9:** BHN by —, R&D Challenge 1    
+**Session 2, 2/9:** BHN by Arash, R&D Challenge 1    
 **Session 3, 2/16:** BHN by —, R&D Challenge 1      
 **Session 4, 2/23:** BHN by —, Challenge 1 due / Presentations, Field Trip             
 **Session 5, 3/2:** BHN by —, R&D Challenge 2     
