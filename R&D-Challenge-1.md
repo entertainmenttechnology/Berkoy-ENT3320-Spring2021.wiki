@@ -18,7 +18,7 @@ Details below.
   
 # ROLES AND RESPONSIBILITIES  
   
-## Project Manager— Ranuka 
+## Project Manager— Renuka 
 **ONGOING RESPONSIBILITIES:**  
 * **Be our Time Boss.** Keep us on schedule for:   
   * morning meetings 11:30-12 (15-20 minutes BHN Exercise, 10 min planning/announcements).
