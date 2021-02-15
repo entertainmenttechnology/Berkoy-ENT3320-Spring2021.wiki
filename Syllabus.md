@@ -136,21 +136,21 @@ _The schedule is subject to change as needed._
 
 **Session 1, 2/2:** BHN by Allison, Introductions, Project Overview, Set Up    
 **Session 2, 2/9:** BHN by Arash, R&D Challenge 1    
-**Session 3, 2/16:** BHN by —, R&D Challenge 1      
-**Session 4, 2/23:** BHN by —, Challenge 1 due / Presentations, Field Trip             
-**Session 5, 3/2:** BHN by —, R&D Challenge 2     
-**Session 6, 3/9:** BHN by —, R&D Challenge 2      
-**Session 7, 3/16:** BHN by —, Challenge 2 due / Presentations, Field Trip           
-**Session 8, 3/23:** BHN by — , R&D Challenge 3           
+**Session 3, 2/16:** BHN by Justin, R&D Challenge 1      
+**Session 4, 2/23:** BHN by Camille & Renuka, Challenge 1 due / Presentations, Field Trip             
+**Session 5, 3/2:** BHN by Shequana, R&D Challenge 2     
+**Session 6, 3/9:** BHN by John, R&D Challenge 2      
+**Session 7, 3/16:** BHN by Philip & Odalys, Challenge 2 due / Presentations, Field Trip           
+**Session 8, 3/23:** BHN by Anthony , R&D Challenge 3           
 (3/30: NO CLASS - SPRING RECESS)    
-**Session 9, 4/6:** BHN by —, R&D Challenge 3   
-**Session 10, 4/13:** BHN by —, Challenge 3 due / Presentations, Field Trip                        
-**Session 11, 4/20:** BHN by —, R&D Challenge 4        
-**Session 12, 4/27:** BHN by —, R&D Challenge 4           
-**Session 13, 5/4:** BHN by —, Challenge 4 due / Presentations, Field Trip          
-**Session 14, 5/11:** BHN by —, R&D Final Iteration Challenge       
+**Session 9, 4/6:** BHN by Mykhal, R&D Challenge 3   
+**Session 10, 4/13:** BHN by Makeda & Terry, Challenge 3 due / Presentations, Field Trip                        
+**Session 11, 4/20:** BHN by Brian, R&D Challenge 4        
+**Session 12, 4/27:** BHN by Ekemini, R&D Challenge 4           
+**Session 13, 5/4:** BHN by Cindy, Challenge 4 due / Presentations, Field Trip          
+**Session 14, 5/11:** BHN by Max, R&D Final Iteration Challenge       
 (5/18: NO CLASS - READING DAY)                 
-**Session 15, 5/25:** BHN by —, R&D Final Iteration Challenge, Final Presentations, and Wrap Up     
+**Session 15, 5/25:** BHN by Mohamed, R&D Final Iteration Challenge, Final Presentations, and Wrap Up     
    
 
   
