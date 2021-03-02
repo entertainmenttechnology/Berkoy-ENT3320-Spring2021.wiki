@@ -107,7 +107,7 @@ The main mission for R&D2 is to more fully step into the Project Management role
 
   
 * Makeda and Mykhal - Sound and music prototyping.    
-  * Work together (though may also subdivide) to begin rapid prototyping of thematic music/sound ideas for the identified webinar buckets (intro, outro, background/content presentation, interview), while focusing on intro music for now. Consider musical themes that can lend themselves to progressive variation throughout the project- upbeat version, "creepy" version, dramatic version, etc.. The idea here is to develop many ideas more quickly, to later narrow down and develop further. Discuss details with AB.  
+  * Work together (though may also subdivide) to begin rapid prototyping of thematic music/sound ideas for the identified webinar buckets (intro, outro, background/content presentation, interview), while focusing on intro music for now. Consider musical themes that can lend themselves to progressive variation throughout the project- upbeat version, "creepy" version, dramatic version, etc.. The idea here is to develop many ideas more quickly, to later narrow down and develop further. Discuss details with AB.  **Update: Focus on ideas/samples for intro/theme music only.** 
 
 **R&D 2 DELIVERABLES:**    
 * As noted above.  
