@@ -62,7 +62,8 @@ Continue PM duties as above. It will be even more important to check in and clar
 **R&D 3 RAPID PROTOTYPING:**      
 * For all sketch iterations, fork previous sketches (leaving as is) and submit to R&D 3 section of OP class site.     
 * Iterate overlay sketches— all overlay sketches should include canvas size 1280x720 and camera video 1280x720, in mirror mode (flipped video). Re-calibrate assets as needed.     
-* Discuss with AB ideas for 2-3 interactive sketches to develop for the end of R&D 3, building off of previous work — TBD.   
+* ~Discuss with AB ideas for 2-3 interactive sketches to develop for the end of R&D 3, building off of previous work — TBD.~. 
+* **Update:** Create "rough draft sketches" for two main ideas (discussed as group): "wellness flow" (follow the dots for movement, return variable tracking if following/not following dots, combine with music synthesizer and trails) and "selfie fashion show test" (hands on hips triggers local screenshot download). Pause on juggling and droplets game for now.      
 * In consultation with AB, subdivide tasks and organization within sub-teams. Use Trello for tracking who is doing what, along with progress, consulting with Renuka on Trello questions.     
 * For all sketches, be sure to: fork versions, comment heavily, include user instructions, and credit who worked on the sketch.  
     
@@ -79,7 +80,7 @@ Continue PM duties as above. It will be even more important to check in and clar
   
 ## Researchers / Technical Specialists— Philip, Justin  
 Expand upon your research from past R&Ds and add:    
-* How to create machine learning models specifically for PoseNet.    
+* How to create machine learning models specifically for PoseNet. **Update:** Refer to [this video](https://www.youtube.com/watch?v=FYgYyq-xqAw). 
 * Examples of PoseNet use cases, beyond Dan Shiffman’s examples. Include links to projects and video clips. You may need to do quite a bit of sleuthing here. Focus on PoseNet at first and then expand out to TensorFlow use cases that also implement browser-based skeleton tracking and pose detection.      
 * Use cases of games and interactive installations using AI and machine learning. How is it being used, and what are the trends (recent past and predicted near future)? Provide links and video clips.   
 * What are some of the ethical considerations of machine learning to be aware of, specifically for image and video-based ML?       
@@ -98,20 +99,24 @@ Expand upon your research from past R&Ds and add:
 ## Researchers / Content Specialists— John, Anthony, Makeda, Shequana, Camille, Mykhal 
 
 * John and Anthony - Content research.   
-  * Begin to research trends in “self-optimization” and “life-hacking” with a focus on emerging technologies within this realm.   
+  * Begin to research trends in “self-optimization” and “life-hacking” with a focus on emerging technologies within this realm. **Note for session 2:** we are looking for examples of "extreme wellness" trends for humans, not for machines.     
   * Create a spreadsheet with links to videos, brief description, and source. Include timecode if selecting content as part of a larger video. Create another spreadsheet with links to articles, brief description, and source.  
   * Some search terms to get started: at home crispr kit, diy crispr kit, biohacking, extreme wellness, diy fecal transplant (focus on usage for wellness and spa therapies, not medical usage for illness), consciousness hacking, wellness tech…   
   * Remain on standby for additional research needs.
   
 * Shequana and Camille - Visual prototyping.  
-  * Continue to work on code-driven visual templates and be on standby for additional visual needs. Discuss more details with AB.  
+  * Continue to work on code-driven visual templates and be on standby for additional visual needs. Discuss more details with AB. **Note for session 2**: begin to expand beyond the borders and experiment with additional code-driven templates. Create selects from the prior types you have collected (bullet points, text/image placement, etc.) and go from there.  
 
   
 * Makeda and Mykhal - Sound and music prototyping.    
-  * Discuss with AB — details TBD.   
+  * ~Discuss with AB — details TBD.~  
+  * **Update:** As discussed / proposed:  
+    * Familiarize yourselves with Creative Commons licensing. Moving forward, for any sound effects or music we use, they should either be original (made by you), or have CC licenses with permission to use and modify.  
+    * Create two to three samples (15-30 seconds each) of original music based on R&D 2's intro music examples (in the New Age / Inspirational Style). 
+    * Create sound effects on Max/MSP and edit them on a DAW. And/or feel free to experiment with other platforms for generating sounds.        
 
 **R&D 3 DELIVERABLES:**    
-* As noted above.  
+* As noted above. No written report is needed.      
 * **R&D 3 Summary.**  
   * Briefly summarize how you spent your time, any challenges you may have encountered, and anything else important that we should know.        
 
