@@ -58,7 +58,7 @@ Continue PM duties as above. It will be even more important to check in and clar
 **R&D 3 PRESENTATION:**    
 * Present a 10-15 minute summary of your findings.    
   
-## Software Developers — Arash (Code Manager), Brian, Cindy, Max, Mohamed, Odalys, Terry        
+## Software Developers — Arash (Code Manager), Brian, Cindy, Max, Odalys       
 **R&D 3 RAPID PROTOTYPING:**      
 * For all sketch iterations, fork previous sketches (leaving as is) and submit to R&D 3 section of OP class site.     
 * Iterate overlay sketches— all overlay sketches should include canvas size 1280x720 and camera video 1280x720, in mirror mode (flipped video). Re-calibrate assets as needed.     
@@ -96,7 +96,7 @@ Expand upon your research from past R&Ds and add:
 * Present a 20-30ish minute summary of your findings.      
  
 
-## Researchers / Content Specialists— John, Anthony, Makeda, Shequana, Camille, Mykhal 
+## Researchers / Content Specialists— John, Anthony, Makeda, Shequana, Camille, Mykhal , Terry 
 
 * John and Anthony - Content research.   
   * Begin to research trends in “self-optimization” and “life-hacking” with a focus on emerging technologies within this realm. **Note for session 2:** we are looking for examples of "extreme wellness" trends for humans, not for machines.     
@@ -104,7 +104,7 @@ Expand upon your research from past R&Ds and add:
   * Some search terms to get started: at home crispr kit, diy crispr kit, biohacking, extreme wellness, diy fecal transplant (focus on usage for wellness and spa therapies, not medical usage for illness), consciousness hacking, wellness tech…   
   * Remain on standby for additional research needs.
   
-* Shequana and Camille - Visual prototyping.  
+* Shequana, Camille, Terry - Visual prototyping.  
   * Continue to work on code-driven visual templates and be on standby for additional visual needs. Discuss more details with AB. **Note for session 2**: begin to expand beyond the borders and experiment with additional code-driven templates. Create selects from the prior types you have collected (bullet points, text/image placement, etc.) and go from there.  
 
   
