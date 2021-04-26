@@ -99,11 +99,12 @@ Continue PM duties as above. It will be even more important to check in and clar
 
 ## Researchers / Content Specialists— John, Anthony, Makeda, Shequana, Camille, Mykhal , Terry 
 
-**John and Anthony - Content research.**            ​
-​* Continue self-optimization research from R&D3, focusing on emerging technology use cases in extreme human-wellness trends.  
-​* Copy the video and article spreadsheets from R&D3 (leaving originals as is) and expand on them for R&D4. One spreadsheet is for videos: link to video, brief description of the tech / trend it is covering, source, relevant time code, and search term used to find it. The second spreadsheet is for articles found along the way, organized as above (but without time code). Focus more heavily on the video research and spreadsheet.      
-* Begin with these search terms to get started: at home crispr kit, diy crispr kit, biohacking, extreme wellness, consciousness hacking, wellness tech, Somnox sleep robot, screaming meditation (look for Zoom-based or other internet guided examples of this). We are looking for specific examples / use cases of these trends, not general discussions. After you feel you have exhausted these search terms, consult with AB and PM on ideas for additional search terms.      ​  ​  
-* Remain on standby for additional research needs.    
+**John and Anthony - Content research.**              ​
+​
+* Continue self-optimization research from R&D3, focusing on emerging technology use cases in extreme human-wellness trends.    
+* Copy the video and article spreadsheets from R&D3 (leaving originals as is) and expand on them for R&D4. One spreadsheet is for videos: link to video, brief description of the tech / trend it is covering, source, relevant time code, and search term used to find it. The second spreadsheet is for articles found along the way, organized as above (but without time code). Focus more heavily on the video research and spreadsheet.        
+* Begin with these search terms to get started: at home crispr kit, diy crispr kit, biohacking, extreme wellness, consciousness hacking, wellness tech, Somnox sleep robot, screaming meditation (look for Zoom-based or other internet guided examples of this). We are looking for specific examples / use cases of these trends, not general discussions. After you feel you have exhausted these search terms, consult with AB and PM on ideas for additional search terms.      ​  ​    
+* Remain on standby for additional research needs.      
  
  ​​
   ​​​
@@ -114,7 +115,12 @@ Continue PM duties as above. It will be even more important to check in and clar
 ​​​​  
 
 **Makeda and Mykhal - Sound and music prototyping.**    ​​  
- * Discuss with AB — details TBD.      
+* ~Discuss with AB — details TBD.~ **Update:**   
+* Confirm sound effects needs with software developers. Create original effects, or search for copyright-free effects (in public domain or with appropriate Creative Commons license).  
+* Create original "webinar background music" within "New Age" theme.    
+* For all sound and music deliverables, we will need uncompressed files in .WAV or .AIFF format, as well as compressed files in .OGG format.    
+* Check in with AB if there's downtime, for additional sound needs.  
+
 
 **R&D 4 DELIVERABLES:**    
 * As noted above. No written report is needed.      
@@ -126,20 +132,22 @@ Continue PM duties as above. It will be even more important to check in and clar
 * Each subteam, present a 20ish minute summary of your findings.       ​​
 ​
 ## Creative Technologist — Ekemini         
-* Continue to work with the software developers and branch out in working with the other sub-teams, supporting where needed. Develop a "Creative Tech Glue."       
-* Continue to track a list of ideas in using PoseNet for interactivity in interesting ways, what you’re hearing from the group as well as your own ideas.              
-* Remain on standby for additional needs, as needed.       
+* Continue to work with the software developers and branch out in working with the other sub-teams, supporting where needed. Develop a "Creative Tech Glue." **Update**: In particular, focus the "Creative Tech Glue" on creative troubleshooting for software dev needs and, as time allows, the visual prototyping team.         
+ 
+* Continue to track a list of ideas in using PoseNet for interactivity in interesting ways, what you’re hearing from the group as well as your own ideas.  **Update/clarification:** we will not start any brand new ideas for sketches at this point, but we want to keep tracking any ideas coming up for potential future development. This doesn't need active attention-- just add to it if you hear anything interesting amidst general discussions.     
+* **Update:** Create a new document detailing ideas for the "experience flow" of the two main sketches in development: Wellness Flow and Selfie Fashion Show Test. Check in with AB when ready for feedback.  
+* Remain on standby for additional needs, as needed. **Update:** Check in with AB if identifying new needs. Also check in with AB if feeling lost in too many or too few needs. :)         
         
 ​​
-**R&D 4 DELIVERABLES**:    ​​
-* Idea list as noted above.         
-​​* Additional TBA.            
-​​* **R&D 4 Task log.**  
+**R&D 4 DELIVERABLES**:    ​​  
+* ~Idea list as noted above.~ Idea list and experience flow doc as noted above.                 
+* Additional TBA.                
+* **R&D 4 Task log.**  
   * Briefly summarize how you spent your time, any challenges you may have encountered, and anything else important that we should know.  ​​  
   
 
 **R&D 4 PRESENTATION:**    
-* Present with the Software Devs and additionally report on the ideas list.  
+* Present with the Software Devs and additionally ~report on the ideas list.~ (**update**) report generally on your Creative Tech work from this session.   
 
 
 
