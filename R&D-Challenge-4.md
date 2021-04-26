@@ -45,7 +45,7 @@ Details below.
 **R&D 4 PROJECT MANAGEMENT:**       
 Continue PM duties as above. It will be even more important to check in and clarify tasks with the team (and keep Trello updated), as tasks may continue to evolve.        
 * Coordinate Spring Show planning with AB as needed. 
-* As time allows, begin to document our project process and teamwork- capturing audio, video, and screenshots. Get opt-in from students for any documentation captured, which may include: discussing team roles, process, work in progress, any additional questions you can think of. For video, keep clips short, no longer than 1 minute each, capturing each response as a separate clip.    
+* ~As time allows, begin to document our project process and teamwork- capturing audio, video, and screenshots. Get opt-in from students for any documentation captured, which may include: discussing team roles, process, work in progress, any additional questions you can think of. For video, keep clips short, no longer than 1 minute each, capturing each response as a separate clip.~ **Update**: hold off on process doc until R&D4 completed, due to time crunch.        
    
 **R&D 4 DELIVERABLES:**   
 * Ongoing Progress Logs.    
@@ -82,7 +82,7 @@ Continue PM duties as above. It will be even more important to check in and clar
 ​For this next R&D, we will explore a new platform called Keen and use machine learning to compile this next phase of research.
 * Check out [Keen](https://staykeen.com), a new platform in development via Google for curating online searches, using machine learning to aid in the search process.  You will be invited to collaborative Keens via email from AB.  
 * [Read more about Keen here](https://medium.com/staykeen/want-to-share-your-passion-with-the-world-get-keen-f8a0050b89f).   
-* Collect videos and articles within the following categories/Keens, starting with research you have already collected in your reports and presentations, then expanding the collections with new searches. Keep a heavier focus on use cases.  
+* Collect videos and articles within the following categories/Keens, starting with research you have already collected in your reports and presentations, then expanding the collections with new searches. Keep a heavier focus on use cases. **Update:** be sure to modify search terms within Keen's search tab, to optimize targeted research, and to assist Keen's machine learning algorithm. Keen will continue to learn from your modifications and selections and suggest more appropriate findings to you as you go.     
   * PoseNet (tag with #project, #demo, and additional tags that make sense to you for organizing further).   
   * ML in Arts and Entertainment (tag with #game, #visual, #cinema, and additional tags that make sense to you for organizing further).    
 * Remain on standby for additional research needs.  
