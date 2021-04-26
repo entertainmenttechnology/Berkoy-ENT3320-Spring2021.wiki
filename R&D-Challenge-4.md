@@ -82,16 +82,16 @@ Continue PM duties as above. It will be even more important to check in and clar
 ​For this next R&D, we will explore a new platform called Keen and use machine learning to compile this next phase of research.
 * Check out [Keen](https://staykeen.com), a new platform in development via Google for curating online searches, using machine learning to aid in the search process.  You will be invited to collaborative Keens via email from AB.  
 * [Read more about Keen here](https://medium.com/staykeen/want-to-share-your-passion-with-the-world-get-keen-f8a0050b89f).   
-* Collect videos and articles within the following categories/Keens, starting with research you have already collected in your reports and presentations, then expanding the collections with new searches. Keep a heavier focus on use cases. **Update:** be sure to modify search terms within Keen's search tab, to optimize targeted research, and to assist Keen's machine learning algorithm. Keen will continue to learn from your modifications and selections and suggest more appropriate findings to you as you go.     
+* Collect videos and articles within the following categories/Keens, starting with research you have already collected in your reports and presentations, then expanding the collections with new searches. Keep a heavier focus on use cases. **Update:** be sure to modify search terms within Keen's "searches" tab, to optimize targeted research. Keen will continue to learn from the selections you move from the "explore" to "gems" tabs and will suggest more appropriate findings as you go.     
   * PoseNet (tag with #project, #demo, and additional tags that make sense to you for organizing further).   
   * ML in Arts and Entertainment (tag with #game, #visual, #cinema, and additional tags that make sense to you for organizing further).    
 * Remain on standby for additional research needs.  
-* For your presentation, summarize how Keen works and your experience with it. Present a range of video selections of new use cases that you have found. No report is needed for this R&D.      
+* For your presentation, summarize how Keen works and your experience with it. Present a range of video selections of new use cases that you have found. No report is needed for this R&D.        
   
 **R&D 4 DELIVERABLES:**   
-* Keens and slide presentation on above.  
+* Keens and slide presentation on above.    
 * **R&D 4 Task Log.**  
-  * Briefly summarize how you spent your time, any challenges you may have encountered, and anything else important that we should know. 
+  * Briefly summarize how you spent your time, any challenges you may have encountered, and anything else important that we should know. **Update:** include any issues or bugs you experienced with Keen as well as any suggestions you might have for improvements. I will pass these along to Keen's developers.    
 
 **R&D 4 PRESENTATION:**      
 * Present a 20-30ish minute summary of your findings.      
@@ -99,12 +99,12 @@ Continue PM duties as above. It will be even more important to check in and clar
 
 ## Researchers / Content Specialists— John, Anthony, Makeda, Shequana, Camille, Mykhal , Terry 
 
-**John and Anthony - Content research.**        ​
+**John and Anthony - Content research.**            ​
 ​* Continue self-optimization research from R&D3, focusing on emerging technology use cases in extreme human-wellness trends.  
-​* Copy the video and article spreadsheets from R&D3 (leaving originals as is) and expand on them for R&D4. One spreadsheet is for videos: link to video, brief description of the tech / trend it is covering, source, relevant time code, and search term used to find it. The second spreadsheet is for articles found along the way, organized as above (but without time code). Focus more heavily on the video research and spreadsheet.   
-* Begin with these search terms to get started: at home crispr kit, diy crispr kit, biohacking, extreme wellness, consciousness hacking, wellness tech, Somnox sleep robot, screaming meditation (look for Zoom-based or other internet guided examples of this). We are looking for specific examples / use cases of these trends, not general discussions. After you feel you have exhausted these search terms, consult with AB and PM on ideas for additional search terms.    ​  ​   
-​​* Remain on standby for additional research needs.   
-       
+​* Copy the video and article spreadsheets from R&D3 (leaving originals as is) and expand on them for R&D4. One spreadsheet is for videos: link to video, brief description of the tech / trend it is covering, source, relevant time code, and search term used to find it. The second spreadsheet is for articles found along the way, organized as above (but without time code). Focus more heavily on the video research and spreadsheet.      
+* Begin with these search terms to get started: at home crispr kit, diy crispr kit, biohacking, extreme wellness, consciousness hacking, wellness tech, Somnox sleep robot, screaming meditation (look for Zoom-based or other internet guided examples of this). We are looking for specific examples / use cases of these trends, not general discussions. After you feel you have exhausted these search terms, consult with AB and PM on ideas for additional search terms.      ​  ​  
+* Remain on standby for additional research needs.    
+ 
  ​​
   ​​​
 **Shequana, Camille, Terry - Visual prototyping.**       ​​
